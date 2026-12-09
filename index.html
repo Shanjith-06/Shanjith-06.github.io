@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111314">
+  <meta name="description" content="Portfolio of Shanjith R, software developer and computer science student.">
+  <title>Shanjith R — Software Developer</title>
+  <link rel="icon" href="assets/profile.webp" type="image/webp">
+  <link rel="stylesheet" href="style.css">
+  <script src="content.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Shanjith home">SHANJITH<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav" id="nav">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#journey">Journey</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" aria-label="Switch color theme"><span class="theme-icon">◐</span><span class="theme-label">Light</span></button>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="status-dot"></span><span id="availability"></span></p>
+        <p class="hello">Hello, I'm</p>
+        <h1 id="heroName">Shanjith R<span>.</span></h1>
+        <h2 id="heroRole">Software Developer</h2>
+        <p class="hero-description" id="heroTagline"></p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button button-outline" id="resumeLink" href="assets/resume.pdf" target="_blank" rel="noopener">View resume <span>↓</span></a>
+        </div>
+        <div class="hero-socials"><a id="githubLink" href="#" target="_blank" rel="noopener">GitHub ↗</a><a id="linkedinLink" href="#" target="_blank" rel="noopener">LinkedIn ↗</a><span id="location"></span></div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="portrait-glow"></div>
+        <div class="portrait-halo"></div>
+        <img class="portrait" id="profileImage" src="assets/profile.webp" alt="Portrait of Shanjith">
+        <div class="portrait-caption"><span class="caption-line"></span><span>Curious mind. Constant learner.</span></div>
+        <span class="hero-index">01 / 05</span>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span>Scroll to explore</a>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-heading reveal"><p class="eyebrow">A LITTLE INTRODUCTION</p><h2>About <span>me.</span></h2></div>
+      <div class="about-grid">
+        <p class="about-lead reveal" id="aboutText"></p>
+        <div class="about-side reveal"><div class="about-mark">“</div><p>Learning by building, improving through practice, and staying curious along the way.</p><span class="small-rule"></span><span class="muted" id="aboutLocation"></span></div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="section-heading reveal"><p class="eyebrow">THINGS I'VE WORKED ON</p><h2>Selected <span>projects.</span></h2><p class="section-intro">A growing collection of ideas, experiments and applications.</p></div>
+      <div class="project-grid" id="projectGrid"></div>
+      <div class="project-note reveal"><span class="note-symbol">+</span><span>More projects and improvements will be added as I keep learning.</span></div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="section-heading reveal"><p class="eyebrow">TOOLS IN MY TOOLKIT</p><h2>Skills & <span>technologies.</span></h2></div>
+      <div class="skills-grid" id="skillsGrid"></div>
+    </section>
+
+    <section class="section journey-section" id="journey">
+      <div class="section-heading reveal"><p class="eyebrow">WHERE I'VE LEARNED</p><h2>My <span>journey.</span></h2></div>
+      <div class="journey-columns">
+        <div><h3 class="subheading">Education</h3><div class="info-list" id="educationList"></div></div>
+        <div><h3 class="subheading">Certifications</h3><div class="info-list" id="certificateList"></div></div>
+      </div>
+      <div class="languages-row"><span class="eyebrow">LANGUAGES</span><div id="languagesList"></div></div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="contact-panel reveal">
+        <p class="eyebrow">HAVE AN IDEA OR OPPORTUNITY?</p>
+        <h2>Let's make<br><span>something useful.</span></h2>
+        <p class="contact-copy">I'm always open to connecting, learning and exploring meaningful opportunities.</p>
+        <a class="button button-primary" id="emailButton" href="mailto:rshanjith06@gmail.com">Get in touch <span>↗</span></a>
+        <div class="contact-bottom"><span id="contactEmail"></span><div><a id="contactGithub" href="#" target="_blank" rel="noopener">GitHub ↗</a><a id="contactLinkedin" href="#" target="_blank" rel="noopener">LinkedIn ↗</a></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand" href="#home">SHANJITH<span>.</span></a><span>Designed and built with curiosity.</span><span>© <span id="year"></span> Shanjith R</span></footer>
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <dialog class="project-dialog" id="projectDialog">
+    <button class="dialog-close" id="dialogClose" aria-label="Close project details">×</button>
+    <p class="eyebrow" id="dialogCategory">PROJECT DETAILS</p><h2 id="dialogTitle"></h2><p id="dialogDescription"></p><div class="dialog-tags" id="dialogTags"></div><div class="dialog-links" id="dialogLinks"></div>
+  </dialog>
+</body>
+</html>
